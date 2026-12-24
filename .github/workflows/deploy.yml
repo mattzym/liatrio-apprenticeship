@@ -24,7 +24,7 @@ jobs:
 
       - name: Deploy to ECS Express Mode
         id: deploy
-        uses: aws-actions/amazon-ecs-deploy-express-service@v1.2.2
+        uses: aws-actions/amazon-ecs-deploy-express-service@v1.3.0
         with:
           service-name: liatrio-app-4554
           cluster: default
